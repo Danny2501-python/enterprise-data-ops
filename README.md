@@ -15,6 +15,16 @@
 
 </div>
 
+## Portfolio Edition / Resilient execution
+
+The independent [retry example](retry_demo.py) provides bounded exponential backoff for explicitly transient errors. Permanent errors propagate immediately.
+
+```sh
+python -m unittest -v
+```
+
+Three retry test cases passed locally in the review candidate. The retry helper is standalone; integration into the Airflow DAG and production alerting are future work.
+
 ## 01 / Operational overview
 
 An independent orchestration demo for the synthetic lending serving project. The local runner executes quality gates before building analytics and exits nonzero on failure.
