@@ -1,6 +1,11 @@
 <div align="center">
 
-<img src="assets/cover-3d.svg" alt="Isometric DataOps portfolio cover" width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/project-cover-static.svg">
+  <img src="assets/project-cover-motion.svg" alt="DataOps — animated isometric data platform scene" width="100%">
+</picture>
+
+[View full animated cover](assets/project-cover-motion.svg?raw=true)
 
 ![Python](https://img.shields.io/badge/Python-0d9488?style=for-the-badge) ![Airflow](https://img.shields.io/badge/Airflow-0d9488?style=for-the-badge) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0d9488?style=for-the-badge) ![dbt](https://img.shields.io/badge/dbt-0d9488?style=for-the-badge)
 
